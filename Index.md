@@ -6,3 +6,5 @@ https://doc.akka.io/docs/akka-http/current/introduction.html
 There should be services for:
 - user management
 - mail template management
+
+TDD
